@@ -58,33 +58,6 @@
     });
   }
 
-  /* ---------- Появление блоков при скролле ---------- */
-
-  var revealItems = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  if (!('IntersectionObserver' in window) || reduceMotion) {
-    revealItems.forEach(function (el) { el.classList.add('is-visible'); });
-  } else {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-    revealItems.forEach(function (el) { observer.observe(el); });
-
-    // Элементы, уже попавшие в первый экран, показываем сразу
-    window.requestAnimationFrame(function () {
-      revealItems.forEach(function (el) {
-        var rect = el.getBoundingClientRect();
-        if (rect.top < window.innerHeight * 0.9) el.classList.add('is-visible');
-      });
-    });
-  }
-
   /* ---------- Форма бронирования ---------- */
 
   var form = document.getElementById('booking-form');
