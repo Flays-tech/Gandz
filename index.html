@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gandz — кофейня в центре Волгограда | Советская, 28</title>
+  <meta name="description" content="Gandz — светлая кофейня на Советской, 28 в Волгограде. Свежий кофе, авторские десерты, мягкие кресла и бронирование столиков. Ежедневно с 08:30 до 21:00.">
+  <meta name="theme-color" content="#1a1512">
+  <meta property="og:title" content="Gandz — кофейня на Советской, 28 в Волгограде">
+  <meta property="og:description" content="Кофейня в центре Волгограда: свежий кофе, авторские десерты и мягкие кресла. Советская, 28.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d9381e'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23faf5ee' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@300;400;500;600;700&family=Inter:wght@400;500&family=Yellowtail&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="header">
+    <div class="container site-header__inner">
+      <a class="logo" href="#top" aria-label="Gandz coffee — в начало страницы">
+        <span class="logo__name">Gandz</span>
+        <span class="logo__sub">coffee</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#booking">Бронирование</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="header-phone" href="tel:+79297874114">+7 (929) 787-41-14</a>
+        <a class="btn btn--primary btn--small" href="#booking">Забронировать</a>
+        <button class="nav-toggle" id="nav-toggle" type="button"
+                aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow reveal">Волгоград · Советская, 28</p>
+          <h1 class="reveal" style="--delay:60ms">
+            Кофейня <br>на <em>Советской</em>
+          </h1>
+          <p class="hero__lead reveal" style="--delay:120ms">
+            Свежий кофе, авторские десерты и мягкие кресла. Работаем с 08:30 каждый
+            день — заходите на завтрак, за кофе с собой или поработать с ноутбуком.
+          </p>
+          <div class="hero__actions reveal" style="--delay:180ms">
+            <a class="btn btn--primary" href="#booking">
+              Забронировать столик
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="#menu">Посмотреть меню</a>
+          </div>
+          <div class="hero__meta reveal" style="--delay:240ms">
+            <span class="hero__rating">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <strong>4.8</strong>
+              <span class="muted">145 оценок на Яндекс.Картах</span>
+            </span>
+            <span class="hero__hours">Ежедневно <strong>08:30 — 21:00</strong></span>
+          </div>
+        </div>
+
+        <figure class="hero__media reveal" style="--delay:120ms">
+          <div class="photo-placeholder photo-placeholder--hero" role="img"
+               aria-label="Здесь будет фото интерьера">
+            <span class="photo-placeholder__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="2.5" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="8.5" cy="8.5" r="1.5" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M21 15.5 16 10.5 5 21" stroke="currentColor" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="photo-placeholder__text">Здесь будет фото интерьера</span>
+          </div>
+          <div class="hero__badge">
+            <span>С 2019 года<br>в центре города</span>
+          </div>
+          <figcaption class="rating-card">
+            <span class="rating-card__value">4.8</span>
+            <span class="rating-card__text">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span>Рейтинг на Яндекс.Картах</span>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="container">
+        <ul class="features reveal" style="--delay:180ms">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 9h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M16 10h2.5a2.5 2.5 0 0 1 0 5H16M7 3v2M11 3v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            Завтраки
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="4" y="5" width="16" height="11" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M2 19h20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            Можно с ноутбуком
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3.5 9.6a13 13 0 0 1 17 0M6.6 13.1a8.6 8.6 0 0 1 10.8 0M9.6 16.6a4.1 4.1 0 0 1 4.8 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="12" cy="19.6" r="1.05" fill="currentColor"/>
+            </svg>
+            Бесплатный Wi-Fi
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            Столики на улице
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M3 20a6 6 0 0 1 12 0M16 5.5a3 3 0 0 1 0 5M18 20a6 6 0 0 0-3-5.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            До 17 мест
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <div class="photo-placeholder photo-placeholder--about" role="img"
+               aria-label="Здесь будет фото зала">
+            <span class="photo-placeholder__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="2.5" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="8.5" cy="8.5" r="1.5" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M21 15.5 16 10.5 5 21" stroke="currentColor" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="photo-placeholder__text">Здесь будет фото зала</span>
+          </div>
+        </div>
+
+        <div class="about__body">
+          <p class="eyebrow reveal">О нас</p>
+          <h2 class="reveal" style="--delay:60ms">Зал на семнадцать <br>мест</h2>
+          <p class="lead reveal" style="--delay:120ms">
+            Зелёные стены, картины, неоновая вывеска, мягкие кресла и розетки у столов.
+            Сюда приходят поработать пару часов в тишине, встретиться с друзьями
+            или просто выпить кофе по пути.
+          </p>
+
+          <div class="about__cards">
+            <article class="mini-card reveal" style="--delay:80ms">
+              <span class="mini-card__num">01</span>
+              <h3>Свой бариста</h3>
+              <p>Постоянная команда, которая помнит ваш заказ.</p>
+            </article>
+            <article class="mini-card reveal" style="--delay:140ms">
+              <span class="mini-card__num">02</span>
+              <h3>Быстрый Wi-Fi</h3>
+              <p>Стабильный интернет для работы и встреч.</p>
+            </article>
+            <article class="mini-card reveal" style="--delay:200ms">
+              <span class="mini-card__num">03</span>
+              <h3>Авторские десерты</h3>
+              <p>Готовим небольшими партиями каждый день.</p>
+            </article>
+            <article class="mini-card reveal" style="--delay:260ms">
+              <span class="mini-card__num">04</span>
+              <h3>Бронь столиков</h3>
+              <p>Зарезервируем место к вашему приходу.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MENU ================= -->
+    <section class="section section--cream menu" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">Меню</p>
+            <h2 class="reveal" style="--delay:60ms">Кофе и напитки</h2>
+          </div>
+          <p class="section-head__note reveal" style="--delay:120ms">
+            Цены в рублях. S — маленький, M — средний, L — большой.
+          </p>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-group__head reveal">
+            <h3>Классика</h3>
+            <span>Эспрессо · молоко · вода</span>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-card reveal">
+              <h4 class="menu-card__name">Эспрессо 2х</h4>
+              <ul class="price-list">
+                <li><span>S</span><i class="dots" aria-hidden="true"></i><b>220 ₽</b></li>
+              </ul>
+            </article>
+            <article class="menu-card reveal" style="--delay:60ms">
+              <h4 class="menu-card__name">Американо</h4>
+              <ul class="price-list">
+                <li><span>S</span><i class="dots" aria-hidden="true"></i><b>220 ₽</b></li>
+                <li><span>M</span><i class="dots" aria-hidden="true"></i><b>240 ₽</b></li>
+              </ul>
+            </article>
+            <article class="menu-card reveal" style="--delay:120ms">
+              <h4 class="menu-card__name">Капучино</h4>
+              <ul class="price-list">
+                <li><span>S</span><i class="dots" aria-hidden="true"></i><b>240 ₽</b></li>
+                <li><span>M</span><i class="dots" aria-hidden="true"></i><b>240 ₽</b></li>
+              </ul>
+            </article>
+            <article class="menu-card reveal" style="--delay:180ms">
+              <h4 class="menu-card__name">Флэт Уайт</h4>
+              <ul class="price-list">
+                <li><span>S</span><i class="dots" aria-hidden="true"></i><b>270 ₽</b></li>
+              </ul>
+            </article>
+            <article class="menu-card reveal" style="--delay:240ms">
+              <h4 class="menu-card__name">Латте</h4>
+              <ul class="price-list">
+                <li><span>M</span><i class="dots" aria-hidden="true"></i><b>290 ₽</b></li>
+                <li><span>L</span><i class="dots" aria-hidden="true"></i><b>340 ₽</b></li>
+              </ul>
+            </article>
+            <article class="menu-card reveal" style="--delay:300ms">
+              <h4 class="menu-card__name">Раф</h4>
+              <ul class="price-list">
+                <li><span>M</span><i class="dots" aria-hidden="true"></i><b>340 ₽</b></li>
+                <li><span>L</span><i class="dots" aria-hidden="true"></i><b>370 ₽</b></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-group__head reveal">
+            <h3>Холодные и шоколад</h3>
+            <span>Матча · какао · горячий шоколад</span>
+          </div>
+          <div class="menu-grid menu-grid--three">
+            <article class="menu-card reveal">
+              <h4 class="menu-card__name">Матча</h4>
+              <p class="menu-card__tag">Холодная</p>
+              <p class="menu-card__price">350 ₽</p>
+            </article>
+            <article class="menu-card reveal" style="--delay:60ms">
+              <h4 class="menu-card__name">Горячий шоколад</h4>
+              <p class="menu-card__tag">Авторский</p>
+              <p class="menu-card__price">430 ₽</p>
+            </article>
+            <article class="menu-card reveal" style="--delay:120ms">
+              <h4 class="menu-card__name">Какао</h4>
+              <p class="menu-card__tag">Авторский</p>
+              <p class="menu-card__price">320 ₽</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-group">
+          <div class="menu-group__head reveal">
+            <h3>Ещё из меню</h3>
+            <span>Авторские напитки</span>
+          </div>
+          <div class="menu-grid menu-grid--four">
+            <article class="menu-card reveal">
+              <h4 class="menu-card__name">Эспрессо-тоник</h4>
+              <p class="menu-card__price">350 ₽</p>
+            </article>
+            <article class="menu-card reveal" style="--delay:120ms">
+              <h4 class="menu-card__name">Шмель</h4>
+              <p class="menu-card__price">350 ₽</p>
+            </article>
+            <article class="menu-card reveal" style="--delay:180ms">
+              <h4 class="menu-card__name">Раф халва</h4>
+              <p class="menu-card__price">410 ₽</p>
+            </article>
+            <article class="menu-card reveal" style="--delay:240ms">
+              <h4 class="menu-card__name">Пьяный раф</h4>
+              <p class="menu-card__price">420 ₽</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-group menu-group--last">
+          <div class="menu-group__head reveal">
+            <h3>Добавки</h3>
+            <span>К любому напитку</span>
+          </div>
+          <ul class="extras">
+            <li class="reveal"><span>Миндаль</span><b>75 ₽</b></li>
+            <li class="reveal" style="--delay:50ms"><span>Фундук</span><b>75 ₽</b></li>
+            <li class="reveal" style="--delay:100ms"><span>Банан</span><b>75 ₽</b></li>
+            <li class="reveal" style="--delay:150ms"><span>Кокос</span><b>75 ₽</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOOKING ================= -->
+    <section class="section booking" id="booking">
+      <div class="container">
+        <div class="booking__panel">
+          <div class="booking__intro">
+            <p class="eyebrow eyebrow--light reveal">Бронирование</p>
+            <h2 class="reveal" style="--delay:60ms">Забронируйте столик</h2>
+            <p class="booking__text reveal" style="--delay:120ms">
+              Оставьте имя, телефон и удобное время — подтвердим бронь
+              в WhatsApp в течение пяти минут.
+            </p>
+
+            <ul class="booking__points reveal" style="--delay:180ms">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                Ежедневно с 08:30 до 21:00
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                Волгоград, Советская улица, 28
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M6.5 3.5 9 8 7 10a12 12 0 0 0 7 7l2-2 4.5 2.5-1 3A2 2 0 0 1 17.4 22C9.9 21.3 2.7 14.1 2 6.6a2 2 0 0 1 1.5-2.1l3-1Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+                <a href="tel:+79297874114">+7 (929) 787-41-14</a>
+              </li>
+            </ul>
+
+            <p class="booking__hint reveal" style="--delay:220ms">
+              Не хотите заполнять форму? Напишите в
+              <a href="https://wa.me/79297874114" target="_blank" rel="noopener">WhatsApp</a>.
+            </p>
+          </div>
+
+          <div class="booking__form-wrap reveal" style="--delay:140ms">
+            <form class="booking-form" id="booking-form" novalidate>
+              <div class="field">
+                <label for="name">Имя</label>
+                <input type="text" id="name" name="name" placeholder="Как к вам обращаться"
+                       autocomplete="name" required aria-describedby="name-error">
+                <span class="field__error" id="name-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="phone">Телефон</label>
+                <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__"
+                       inputmode="tel" autocomplete="tel" required aria-describedby="phone-error">
+                <span class="field__error" id="phone-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="date">Дата</label>
+                <input type="date" id="date" name="date" required aria-describedby="date-error">
+                <span class="field__error" id="date-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="time">Время</label>
+                <input type="time" id="time" name="time" min="08:30" max="21:00" value="12:00"
+                       required aria-describedby="time-error">
+                <span class="field__error" id="time-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field field--full">
+                <label for="guests">Количество гостей</label>
+                <select id="guests" name="guests" required aria-describedby="guests-error">
+                  <option value="" selected disabled>Выберите количество</option>
+                  <option value="1–2 гостя">1–2</option>
+                  <option value="3–4 гостя">3–4</option>
+                  <option value="5–6 гостей">5–6</option>
+                  <option value="больше 6 гостей">больше 6</option>
+                </select>
+                <span class="field__error" id="guests-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field field--full">
+                <label for="comment">Комментарий <span class="optional">необязательно</span></label>
+                <textarea id="comment" name="comment" rows="3"
+                          placeholder="Пожелания по столику, повод визита, детская коляска…"></textarea>
+              </div>
+
+              <div class="field field--full">
+                <button class="btn btn--primary btn--block" type="submit">
+                  Забронировать
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <p class="form-note">
+                  Нажимая «Забронировать», вы откроете WhatsApp с уже заполненным сообщением.
+                </p>
+                <p class="form-success" id="form-success" role="status" hidden>
+                  Открыли WhatsApp с готовой заявкой. Если окно не появилось, нажмите кнопку ещё раз.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="section reviews" id="reviews">
+      <div class="container reviews__grid">
+        <div class="reviews__summary reveal">
+          <p class="eyebrow">Отзывы</p>
+          <h2>Что пишут гости</h2>
+          <div class="reviews__score">
+            <span class="reviews__value">4.8</span>
+            <div class="rating-plate">
+              <span class="stars stars--lg" aria-hidden="true">★★★★★</span>
+              <span class="rating-plate__text">
+                <strong>Рейтинг на Яндекс.Картах</strong>
+                <span class="muted">145 оценок</span>
+              </span>
+            </div>
+          </div>
+          <p class="reviews__text">
+            Ниже — два отзыва с Яндекс.Карт. Все 145 оценок
+            можно посмотреть по ссылке.
+          </p>
+          <a class="btn btn--ghost" href="https://yandex.ru/maps/?text=Gandz%2C%20%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%2C%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2028"
+             target="_blank" rel="noopener">
+            Читать все отзывы в Яндекс.Картах
+          </a>
+        </div>
+
+        <div class="reviews__list">
+          <figure class="review-card reveal" style="--delay:80ms">
+            <span class="stars" aria-label="Оценка 5 из 5">★★★★★</span>
+            <blockquote>«Зашла в эту кофейню, чтобы немного передохнуть между делами — и не пожалела! Кофе просто волшебный: насыщенный, но без лишней горечи, чувствуется, что зерно подобрали с любовью. Интерьер уютный, располагает к неспешным разговорам или работе за ноутбуком. Обязательно загляну ещё — теперь это моё любимое место для кофейных пауз! 😊»</blockquote>
+            <figcaption>
+              <span class="review-card__avatar" aria-hidden="true">Е</span>
+              <span class="review-card__author">Елена Панина<small>Яндекс.Карты · 22 сентября</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card reveal" style="--delay:160ms">
+            <span class="stars" aria-label="Оценка 5 из 5">★★★★★</span>
+            <blockquote>«Уютное кафе, мягкий свет, приятная обстановка. Очень приветливый персонал - сразу чувствуешь себя как дома. Обязательно загляну еще!»</blockquote>
+            <figcaption>
+              <span class="review-card__avatar" aria-hidden="true">А</span>
+              <span class="review-card__author">Алексей<small>Яндекс.Карты · 29 сентября</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section--cream faq" id="faq">
+      <div class="container faq__inner">
+        <div class="faq__head">
+          <p class="eyebrow reveal">Вопросы</p>
+          <h2 class="reveal" style="--delay:60ms">Частые вопросы</h2>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq-item reveal" open>
+            <summary>
+              <span>Можно ли забронировать столик?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Да, через форму на сайте или по телефону <a href="tel:+79297874114">+7 (929) 787-41-14</a>. Подтверждение придёт в WhatsApp в течение 5 минут.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal" style="--delay:60ms">
+            <summary>
+              <span>Есть ли Wi-Fi?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Да, бесплатный Wi-Fi — подойдёт для работы, встреч и спокойного кофе.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal" style="--delay:120ms">
+            <summary>
+              <span>Можно ли с ноутбуком?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Да, у нас удобно работать: мягкие кресла, розетки и стабильный интернет.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal" style="--delay:180ms">
+            <summary>
+              <span>Какие способы оплаты?</span>
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p>Карты, наличные и QR-код.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTS ================= -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="contacts__head">
+          <div>
+            <p class="eyebrow reveal">Контакты</p>
+            <h2 class="reveal" style="--delay:60ms">Как нас найти</h2>
+          </div>
+          <p class="contacts__lead reveal" style="--delay:120ms">
+            Центральный район, вход с улицы. Открыты каждый день,
+            включая выходные.
+          </p>
+        </div>
+
+        <div class="contacts__grid">
+          <div class="contacts__info reveal">
+            <div class="contact-row">
+              <span class="contact-row__label">Адрес</span>
+              <p>Волгоград, Советская улица, 28<br><span class="muted">Центральный район</span></p>
+            </div>
+            <div class="contact-row">
+              <span class="contact-row__label">Часы работы</span>
+              <p>Ежедневно с 08:30 до 21:00</p>
+            </div>
+            <div class="contact-row">
+              <span class="contact-row__label">Телефон</span>
+              <p><a href="tel:+79297874114">+7 (929) 787-41-14</a></p>
+            </div>
+            <div class="contact-row">
+              <span class="contact-row__label">WhatsApp</span>
+              <p><a href="https://wa.me/79297874114" target="_blank" rel="noopener">Написать в WhatsApp</a></p>
+            </div>
+            <div class="contact-row">
+              <span class="contact-row__label">Instagram</span>
+              <p><a href="https://instagram.com/gandzcoffee" target="_blank" rel="noopener">Мы в Instagram</a></p>
+            </div>
+            <div class="contacts__actions">
+              <a class="btn btn--primary" href="#booking">Забронировать столик</a>
+              <a class="btn btn--ghost" href="tel:+79297874114">Позвонить</a>
+            </div>
+          </div>
+
+          <div class="contacts__map reveal" style="--delay:120ms">
+            <!-- Карта рисуется через Яндекс.Карты JS API (script.js).
+                 Метка стоит на входе в кофейню: 48.714680, 44.531152, зум 17. -->
+            <div
+              id="map"
+              class="map-canvas"
+              role="application"
+              aria-label="Карта: Gandz Coffee, Волгоград, улица Советская, 28"></div>
+            <a class="map-card"
+               href="https://yandex.ru/maps/?ll=44.531152%2C48.714680&z=17&pt=44.531152%2C48.714680"
+               target="_blank" rel="noopener">
+              <span class="map-card__title">Gandz Coffee</span>
+              <span class="map-card__text">Волгоград, Советская 28</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="logo logo--footer" href="#top" aria-label="Gandz coffee — в начало страницы">
+        <span class="logo__name">Gandz</span>
+        <span class="logo__sub">coffee</span>
+      </a>
+      <nav class="site-footer__nav" aria-label="Навигация в подвале">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#booking">Бронирование</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <p class="site-footer__meta">
+        Волгоград, Советская улица, 28 · Ежедневно 08:30–21:00<br>
+        © <span id="year">2026</span> Кофейня Gandz
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
